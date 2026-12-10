@@ -1,12 +1,16 @@
 <div align="center">
 
-# OHenrique Optimization — Windows 10
+<img src="https://img.shields.io/badge/OHenrique%20Tools%20%C2%B7%20Windows-F97316?style=for-the-badge" alt="OHenrique Tools · Windows">
 
-**Otimização e manutenção do Windows em PowerShell.**
+# OHenrique Optimization | Windows 10
+
+**Otimização e manutenção do Windows 10 em PowerShell.**
 
 ![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?logo=powershell&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
+
+[Portfólio de OHenrique](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/OHenrique-Optimization-Windows-10)
 
 </div>
 
@@ -71,3 +75,7 @@ Assim não tem pasta escondendo o arquivo que realmente importa.
 MIT License — Copyright © 2026 OHenrique.
 
 Leia o script antes de executar alterações administrativas em uma máquina importante.
+
+---
+
+<div align="center">Projeto de <a href="https://github.com/ScxttZarek">OHenrique / ScxttZarek</a></div>
