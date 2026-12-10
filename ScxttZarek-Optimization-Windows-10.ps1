@@ -1,18 +1,18 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 OHenrique
-# OHenrique Optimization - Windows 10
+# Copyright (c) 2026 ScxttZarek
+# ScxttZarek Optimization - Windows 10
 # Version: 1.0.0
 
 & {
 
 # ============================================================
-# OHenrique Optimization
+# ScxttZarek Optimization
 # Windows 10 Universal Edition
 # Notebooks & Desktops
 # ============================================================
 
 $ErrorActionPreference = "Continue"
-$Host.UI.RawUI.WindowTitle = "OHenrique Optimization | Windows 10 Universal"
+$Host.UI.RawUI.WindowTitle = "ScxttZarek Optimization | Windows 10 Universal"
 
 function Banner {
     Clear-Host
@@ -91,7 +91,7 @@ catch {
 }
 
 $Desktop = [Environment]::GetFolderPath("Desktop")
-$Log = Join-Path $Desktop ("OHenrique_Windows10_" + (Get-Date -Format "yyyy-MM-dd_HH-mm-ss") + ".log")
+$Log = Join-Path $Desktop ("ScxttZarek_Windows10_" + (Get-Date -Format "yyyy-MM-dd_HH-mm-ss") + ".log")
 
 try {
     Start-Transcript -Path $Log -Force | Out-Null
@@ -170,7 +170,7 @@ function Etapa {
     $script:Atual++
     $Percent = [math]::Round(($script:Atual / $script:Total) * 100)
 
-    Write-Progress -Activity "OHenrique Optimization | Windows 10" `
+    Write-Progress -Activity "ScxttZarek Optimization | Windows 10" `
         -Status "Etapa $script:Atual de $script:Total - $Nome" `
         -PercentComplete $Percent
 
@@ -192,7 +192,7 @@ function Etapa {
 
 Etapa "Criando ponto de restauracao" {
     try {
-        Checkpoint-Computer -Description "OHenrique Optimization Windows 10" `
+        Checkpoint-Computer -Description "ScxttZarek Optimization Windows 10" `
             -RestorePointType "MODIFY_SETTINGS" -ErrorAction Stop
         OK "Ponto de restauracao criado."
     } catch {
@@ -364,7 +364,7 @@ try {
     $LiberadoGB = [math]::Round(($FreeAfter - $FreeBefore) / 1GB, 2)
 } catch { $LiberadoGB = 0 }
 
-Write-Progress -Activity "OHenrique Optimization | Windows 10" -Completed
+Write-Progress -Activity "ScxttZarek Optimization | Windows 10" -Completed
 
 Clear-Host
 Banner

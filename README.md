@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://img.shields.io/badge/OHenrique%20Tools%20%C2%B7%20Windows-F97316?style=for-the-badge" alt="OHenrique Tools · Windows">
+<img src="https://img.shields.io/badge/ScxttZarek%20Tools%20%C2%B7%20Windows-F97316?style=for-the-badge" alt="ScxttZarek Tools · Windows">
 
-# OHenrique Optimization | Windows 10
+# ScxttZarek Optimization | Windows 10
 
 **Otimização e manutenção do Windows 10 em PowerShell.**
 
@@ -10,7 +10,7 @@
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 
-[Portfólio de OHenrique](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/OHenrique-Optimization-Windows-10)
+[Portfólio de ScxttZarek](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/ScxttZarek-Optimization-Windows-10)
 
 </div>
 
@@ -23,7 +23,7 @@
 
 ### 1. Baixe o arquivo principal
 
-👉 **[OHenrique-Optimization-Windows-10.ps1](OHenrique-Optimization-Windows-10.ps1)**
+👉 **[ScxttZarek-Optimization-Windows-10.ps1](ScxttZarek-Optimization-Windows-10.ps1)**
 
 No GitHub, abra o arquivo e use **Download raw file**.
 
@@ -36,7 +36,7 @@ Pesquise por **PowerShell** ou **Terminal**, clique com o botão direito e escol
 Entre na pasta onde ele foi baixado e rode:
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\OHenrique-Optimization-Windows-10.ps1"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File ".\ScxttZarek-Optimization-Windows-10.ps1"
 ```
 
 Pronto. A ferramenta abre sua própria interface e pergunta quais opções você deseja aplicar.
@@ -65,17 +65,17 @@ O script não desativa Defender, Windows Update, SysMain, Windows Search ou o ar
 ```text
 README.md
 LICENSE
-OHenrique-Optimization-Windows-10.ps1
+ScxttZarek-Optimization-Windows-10.ps1
 ```
 
 Assim não tem pasta escondendo o arquivo que realmente importa.
 
 ## 📄 Licença
 
-MIT License — Copyright © 2026 OHenrique.
+MIT License — Copyright © 2026 ScxttZarek.
 
 Leia o script antes de executar alterações administrativas em uma máquina importante.
 
 ---
 
-<div align="center">Projeto de <a href="https://github.com/ScxttZarek">OHenrique / ScxttZarek</a></div>
+<div align="center">Projeto de <a href="https://github.com/ScxttZarek">ScxttZarek</a></div>
